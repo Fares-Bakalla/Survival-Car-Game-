@@ -12,3 +12,7 @@ const sf::Texture& enemyTexture(int idx); // The idx variable is the number of e
 const sf::Texture& roadTexture(); // Scrolling background.
 const sf::Texture& coinTexture(); // Animated coin sprite-sheet.
 const sf::Texture& streetlightTexture(); // Lamp-post sprite.
+const sf::Texture& speedBoostTexture(); // speed_boost sprite.
+const sf::Texture& invincibilityTexture(); // Invincibility sprite.
+const sf::Texture& scorePickupTexture(); // score_pickup sprite.
+

@@ -43,3 +43,24 @@ const sf::Texture& streetlightTexture() {
     if (!tex.loadFromFile("sprites/streetlight.png")) exit;
     return tex;
 }
+
+
+const sf::Texture& speedBoostTexture() {
+    static sf::Texture tex;
+    if (!tex.loadFromFile("sprites/speedboost.png")) exit;
+    return tex;
+}
+
+
+const sf::Texture& invincibilityTexture() {
+    static sf::Texture tex;
+    if (!tex.loadFromFile("sprites/invincibility.png")) exit;
+    return tex;
+}
+
+
+const sf::Texture& scorePickupTexture() {
+    static sf::Texture tex;
+    if (!tex.loadFromFile("sprites/score_pickup.png")) exit;
+    return tex;
+}

@@ -60,6 +60,7 @@ bool Car::isOffScreen() const {
     return check;
 }
 
+
 bool Car::collidesWith(const Car& other) const {
     float ax = m_x - w * 0.5f;             // left edge of player car.
     float ay = m_y;                        // top  edge of player car. 
