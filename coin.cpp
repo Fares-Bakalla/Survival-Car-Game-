@@ -11,7 +11,7 @@
 //    1. Build a std::vector<sf::IntRect> with one rect per animation frame.
 //    2. Use a sf::Clock to measure how long the current frame has been shown.
 //    3. When elapsed, it advances to the next frame 
-//       and call setTextureRect(m_frames[m_currFrame]).
+//       and call setTextureRect(m_frames[m_currFrame]). 
 // -----------------------------------------------------------------------------
 
 Coin::Coin(float x, float y)

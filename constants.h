@@ -24,7 +24,7 @@ const float COIN_DISPLAY_R  = 18.f;  // collision + visual radius.
 
 // Speed-boost pickup parameters
 const float BOOST_DISPLAY_R      = 14.f;   // collision + visual radius.
-const float BOOST_EXTRA_SPEED    =  6.f;   // speed is added on top of current speed.
+const float BOOST_EXTRA_SPEED    =  10.f;   // speed is added on top of current speed.
 const float BOOST_DURATION       =  4.f;   // seconds the boost lasts.
 const float BOOST_SPAWN_INTERVAL = 9.f;   // seconds between boost-pickup spawns.
 
