@@ -8,14 +8,14 @@
 
 // sf::Text arguments take(font, string, size).
 UserInterface::UserInterface(sf::Font& font)
-    : scoreTxt    (font, "",              22),
-      coinsTxt    (font, "",              18),
-      titleTxt    (font, "SURVIVAL CAR GAME",   54),
-      promptTxt   (font, "",              24),
+    : scoreTxt    (font, "", 22),
+      coinsTxt    (font, "", 18),
+      titleTxt    (font, "SURVIVAL CAR GAME", 54),
+      promptTxt   (font, "", 24),
       controlsTxt (font, "WASD / Arrows: drive   |   1-2-3: difficulty", 16),
-      diffTxt     (font, "",              22),
-      gameOverTxt (font, "GAME OVER",     52),
-      finalStatsTxt(font, "",             28)
+      diffTxt     (font, "", 22),
+      gameOverTxt (font, "GAME OVER", 52),
+      finalStatsTxt(font, "", 28)
 {
     scoreTxt.setFillColor(sf::Color::White);
     scoreTxt.setPosition(sf::Vector2f(10.f, 10.f));
