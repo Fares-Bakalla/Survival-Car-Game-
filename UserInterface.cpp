@@ -10,7 +10,7 @@
 UserInterface::UserInterface(sf::Font& font)
     : scoreTxt    (font, "", 22),
       coinsTxt    (font, "", 18),
-      titleTxt    (font, "SURVIVAL CAR GAME", 54),
+      titleTxt    (font, "SURVIVAL CAR GAME", 44),
       promptTxt   (font, "", 24),
       controlsTxt (font, "WASD / Arrows: drive   |   1-2-3: difficulty", 16),
       diffTxt     (font, "", 22),

@@ -16,7 +16,7 @@ private:
     void keepOnRoad();
 
 public:
-    PlayerCar(float x, float y, float maxSpeed = 12.f);
+    PlayerCar(float x, float y, float maxSpeed);
 
     float getSpeed() const { return speed; }
     void rampUp();
